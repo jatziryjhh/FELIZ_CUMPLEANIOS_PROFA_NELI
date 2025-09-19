@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños, Profa Neli 🎉</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌸 ¡Feliz Cumpleaños, Profa Neli! 🌸</h1>
+        </header>
+
+        <main>
+            <section class="mensaje">
+                <p>
+                    Hoy celebramos a una maestra que no solo nos enseñó, sino que también 
+                    nos acompañó en cada etapa de nuestra ingeniería. 🙌
+                </p>
+                <p>
+                    Queremos agradecerle por su paciencia, por sus consejos y por todo 
+                    lo que compartió con nosotros en este camino. 💡
+                </p>
+                <p>
+                    Le deseamos lo mejor en este nuevo año de vida: mucha salud, 
+                    alegría, éxitos y momentos hermosos junto a sus seres queridos. 🌷✨
+                </p>
+                <p class="firma">
+                    Con cariño y respeto, sus alumnos que siempre la recordarán con gratitud. 💻❤️
+                </p>
+            </section>
+
+            <section class="confetti-zone">
+                <button id="confettiBtn">🎉 ¡Lanzar confeti! 🎉</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hecho con mucho ❤️ y <span>&lt;/&gt;</span> por sus alumnos ingenieros.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("confettiBtn").addEventListener("click", () => {
+            for (let i = 0; i < 80; i++) {
+                const confetti = document.createElement("div");
+                confetti.classList.add("confetti");
+                confetti.style.left = Math.random() * window.innerWidth + "px";
+                confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 80%, 60%)`;
+                confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+                confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+                document.body.appendChild(confetti);
+
+                setTimeout(() => confetti.remove(), 5000);
+            }
+        });
+    </script>
+</body>
+</html>
